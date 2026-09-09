@@ -19,4 +19,8 @@ Auch mein beruflicher Alltag hat sich verändert: Weg von der reinen Softwareent
 
 Es wird nicht der millionsten Beitrag zum Thema Prompting, KI Lifecycle, Ki Slob verfasst.
 
-Ich hoffe, dass die zukünftigen Themen hier DIY, Heimwerk, Leadership werden.
+Ich bin mir nicht sicher in welche Richtung es sich hier entwickelt. Ich habe einige DIY Projekte gemacht und werde versuchen hier darüber zu berichten.
+
+Auf Bald
+
+Kuba
