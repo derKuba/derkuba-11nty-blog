@@ -36,19 +36,21 @@ layout: layouts/base.njk
           {{ content | safe }}
           </div>
 
-          {%- set nextPost = collections.posts | getNextCollectionItem(page) %}
-          {%- set previousPost = collections.posts | getPreviousCollectionItem(page) %}
+          {%- set isEnglish = "/posts/en/" in page.inputPath %}
+          {%- set navPosts = collections.englishPosts if isEnglish else collections.allPostsExceptEnglish %}
+          {%- set nextPost = navPosts | getNextCollectionItem(page) %}
+          {%- set previousPost = navPosts | getPreviousCollectionItem(page) %}
           {%- if nextPost or previousPost %}
             <nav class="post-navigation">
               {%- if previousPost %}
                 <a href="{{ previousPost.url | url }}" class="post-nav-card post-nav-prev">
-                  <span class="post-nav-label">← Vorheriger Artikel</span>
+                  <span class="post-nav-label">← {{ "Previous article" if isEnglish else "Vorheriger Artikel" }}</span>
                   <span class="post-nav-title">{{ previousPost.data.title }}</span>
                 </a>
               {% endif %}
               {%- if nextPost %}
                 <a href="{{ nextPost.url | url }}" class="post-nav-card post-nav-next">
-                  <span class="post-nav-label">Nächster Artikel →</span>
+                  <span class="post-nav-label">{{ "Next article" if isEnglish else "Nächster Artikel" }} →</span>
                   <span class="post-nav-title">{{ nextPost.data.title }}</span>
                 </a>
               {% endif %}
